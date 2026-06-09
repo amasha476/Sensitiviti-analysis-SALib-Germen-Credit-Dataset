@@ -1,6 +1,6 @@
 # Beyond SHAP: Global Sensitivity Analysis for Credit Risk Models
 
-> Applying Sobol, Morris, and FAST sensitivity methods to a gradient-boosted credit risk classifier — a deeper look at what drives model predictions beyond traditional feature importance.
+> Applying Sobol, Morris, and FAST sensitivity methods to a gradient-boosted credit risk classifier - a deeper look at what drives model predictions beyond traditional feature importance.
 
 ---
 
